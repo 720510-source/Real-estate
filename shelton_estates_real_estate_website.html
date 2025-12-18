@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHELTON ESTATES</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background: #1f3c5b;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #142a40;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1f3c5b;
+    }
+
+    .hero {
+      background-image: url("https://images.unsplash.com/photo-1568605114967-8130f3a36994");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fafafa;
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card div {
+      padding: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #142a40;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* Simple animation */
+    .fade-in {
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>SHELTON ESTATES</h1>
+    <p>Trusted Real Estate Solutions Near Downtown Los Angeles</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#properties">Available Properties</a>
+    <a href="#customers">Satisfied Customers</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero fade-in">
+    <h1>Find Your Next Home With Confidence</h1>
+    <p>Helping buyers and sellers make informed real estate decisions</p>
+  </section>
+
+  <!-- ABOUT PAGE -->
+  <section id="about" class="fade-in">
+    <h2>About Shelton Estates</h2>
+    <p>
+      Shelton Estates is a client-focused real estate company dedicated to providing
+      accurate market information and transparent guidance. Studies by the National
+      Association of Realtors show that buyers who work with professional agents
+      are more likely to avoid pricing and contract issues.
+    </p>
+    <p>
+      Our mission is to simplify the buying and selling process while delivering
+      reliable data, local expertise, and personalized service.
+    </p>
+
+    <video width="100%" controls>
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- PROPERTIES PAGE -->
+  <section id="properties" class="fade-in">
+    <h2>Available Properties</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be" alt="House 1">
+        <div>
+          <h3>3 Bed / 2 Bath – Montebello</h3>
+          <p>$675,000 • Close to downtown LA</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="House 2">
+        <div>
+          <h3>2 Bed / 1 Bath – El Monte</h3>
+          <p>$599,000 • Great starter home</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6" alt="House 3">
+        <div>
+          <h3>4 Bed / 3 Bath – Baldwin Park</h3>
+          <p>$725,000 • Family-friendly neighborhood</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOMERS PAGE -->
+  <section id="customers" class="fade-in">
+    <h2>Satisfied Customers</h2>
+    <p>
+      According to Zillow research, homes listed with professional marketing
+      sell faster and closer to asking price. Our clients consistently report
+      high satisfaction with our communication and results.
+    </p>
+
+    <blockquote>
+      "Shelton Estates made buying our first home stress-free and simple." – J. Ramirez
+    </blockquote>
+    <blockquote>
+      "Professional, honest, and knowledgeable. Highly recommend!" – A. Chen
+    </blockquote>
+
+    <audio controls>
+      <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <!-- CONTACT PAGE -->
+  <section id="contact" class="fade-in">
+    <h2>Contact Us</h2>
+    <p>Have questions or want to schedule a showing? Get in touch below.</p>
+
+    <form>
+      <label>Name:</label><br />
+      <input type="text" required /><br /><br />
+
+      <label>Email:</label><br />
+      <input type="email" required /><br /><br />
+
+      <label>Message:</label><br />
+      <textarea rows="5" required></textarea><br /><br />
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SHELTON ESTATES | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
